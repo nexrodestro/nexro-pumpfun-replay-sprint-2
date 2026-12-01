@@ -1,7 +1,10 @@
 # nexro-pumpfun-replay-sprint-2 — "rq-ladder rider", sprint edition
 
-Paper bot for the $2 Sprint: 6-Hour Solana Memecoin Paper-Trading Bot
-(`u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7`). Free to enter,
+[![make.fun](https://make.fun/badge/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7.svg)](https://make.fun/bounty/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7)
+[![rank](https://make.fun/badge/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7/nexrodestro/nexro-pumpfun-replay-sprint-2/rank.svg)](https://make.fun/bounty/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7)
+[![reward](https://make.fun/badge/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7/nexrodestro/nexro-pumpfun-replay-sprint-2/reward.svg)](https://make.fun/bounty/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7)
+
+Paper bot for the [$2 Sprint: 6-Hour Solana Memecoin Paper-Trading Bot](https://make.fun/bounty/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7) (`u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7`). Free to enter,
 winner-take-all, prize only for net PnL > 0 SOL after every fee on the
 6-hour final window recorded after entries close.
 
